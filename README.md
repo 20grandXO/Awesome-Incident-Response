@@ -49,6 +49,7 @@ A curated list of tools and resources for security incident response, aimed to h
 * [TheHive](https://thehive-project.org/) - TheHive is a scalable 3-in-1 open source and free solution designed to make life easier for SOCs, CSIRTs, CERTs and any information security practitioner dealing with security incidents that need to be investigated and acted upon swiftly.
 * [X-Ways Forensics](http://www.x-ways.net/forensics/) - X-Ways is a forensics tool for Disk cloning and imaging. It can be used to find deleted files and disk analysis
 * [Zentral](https://github.com/zentralopensource/zentral) - combines osquery's powerful endpoint inventory features with a flexible notification and action framework. This enables one to identify and react to changes on OS X and Linux clients.
+- [KubeStellar Console](https://github.com/kubestellar/console) — Multi-cluster Kubernetes management console; aggregate cluster health visibility, RBAC auditing, and AI-assisted triage across cloud and edge environments.
 
 ### Books
 
